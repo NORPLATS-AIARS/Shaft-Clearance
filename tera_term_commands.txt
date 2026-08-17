@@ -1,0 +1,30 @@
+Tera Term commands (paste one per line, press Enter):
+
+# Set anchor static network:
+ifconfig 172.16.1.228 255.255.240.0 172.16.1.241
+
+# Apply saved settings (reboot):
+reset
+# OR try autoneg first:
+autoneg
+
+# Confirm:
+ifconfig
+
+# Set server destination:
+server 172.16.1.241:5555
+server
+
+# Set ToA destination:
+toadest ethernet
+toadest
+
+# Enable tag reporting:
+tag on
+tag
+
+# Ping test:
+ping 172.16.1.241
+
+# Capture a packet example (on server):
+# sudo tcpdump -s 0 -A -n udp and port 5555 -c 1

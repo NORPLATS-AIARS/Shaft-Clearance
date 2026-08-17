@@ -1,0 +1,12 @@
+# Map anchor logical names to IPs and labels.
+# Edit the IP addresses to match your anchors.
+anchors:
+  shaft:
+    ip: "172.16.1.228"
+    label: "Shaft Entrance"
+  workplace:
+    ip: "172.16.1.229"
+    label: "Underground Workplace"
+  lamproom:
+    ip: "172.16.1.230"
+    label: "Lamproom"

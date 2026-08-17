@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  anchor-server:
+    build: .
+    container_name: anchor-server
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+      - "172.16.1.241:5555:5555/udp"
+    volumes:
+      - ./data:/data
+      - ./anchors.yml:/app/anchors.yml:ro
+    environment:
+      - UDP_HOST=0.0.0.0
+      - UDP_PORT=5555
+      - DB_PATH=/data/tags.db
+      - ANCHORS_CONFIG=/app/anchors.yml
